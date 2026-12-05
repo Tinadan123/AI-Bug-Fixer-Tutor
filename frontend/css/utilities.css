@@ -1,0 +1,29 @@
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+.page-section[hidden] {
+  display: none !important;
+}
+
+/* Hide inactive dashboard sections */
+[hidden] {
+  display: none !important;
+}
+
+/* Keep dashboard navigation visible */
+.dashboard-nav a.active {
+  color: #1d4ed8;
+  background: #eff6ff;
+  border-radius: 8px;
+}

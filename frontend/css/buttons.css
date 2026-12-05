@@ -1,0 +1,88 @@
+/* Buttons */
+
+.btn {
+  border: 1px solid #d5dfec;
+  background: #fff;
+  color: #334766;
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.18s ease,
+              border-color 0.18s ease,
+              box-shadow 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.btn:hover {
+  background: #f1f6fd;
+  border-color: #b8cce8;
+}
+
+.btn:active {
+  background: #e6effc;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+  padding: 13px 21px;
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+
+.btn-success {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+
+.btn-success:hover {
+  background: #166534;
+  border-color: #166534;
+}
+
+.btn-danger {
+  color: #b91c1c;
+  border-color: #fecaca;
+  background: #fff7f7;
+}
+
+.btn-danger:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+.btn-ghost {
+  background: #fff;
+  color: #334766;
+}
+
+.file-label {
+  cursor: pointer;
+}
+
+.notice {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+  background: #f8fafc;
+  border: 1px solid #e8eef6;
+  border-radius: 9px;
+  padding: 11px 13px;
+  margin: 15px 0 0;
+}
+

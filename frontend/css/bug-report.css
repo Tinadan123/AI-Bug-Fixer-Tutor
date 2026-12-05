@@ -1,0 +1,155 @@
+/* Empty state and filters */
+
+.empty-state {
+  border: 1px dashed #cbd8e8;
+  background: #f8faff;
+  color: var(--muted);
+  padding: 24px;
+  border-radius: 11px;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.filters {
+  margin: 15px 0;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.filters select {
+  min-width: 145px;
+}
+
+/* Bug report cards */
+
+.issues-list,
+.history-list {
+  display: grid;
+  gap: 12px;
+}
+
+.issue-card,
+.history-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 17px;
+  overflow: hidden;
+}
+
+.issue-card {
+  border-left: 4px solid #94a3b8;
+}
+
+.issue-card.severity-error {
+  border-left-color: var(--red);
+}
+
+.issue-card.severity-warning {
+  border-left-color: #d97706;
+}
+
+.issue-card.severity-info {
+  border-left-color: var(--blue);
+}
+
+.issue-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.issue-meta,
+.history-meta {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.issue-message,
+.issue-suggestion {
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.issue-suggestion {
+  margin-top: 9px;
+  color: #2459a6;
+}
+
+.severity {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 5px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  background: var(--blue-light);
+  color: var(--blue-dark);
+}
+
+.severity.error {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.severity.warning {
+  color: #92400e;
+  background: #fffbeb;
+}
+
+.severity.info {
+  color: var(--blue-dark);
+  background: var(--blue-light);
+}
+
+.issue-code,
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f4f7fc;
+  border: 1px solid #e1e8f2;
+  border-radius: 9px;
+  padding: 12px;
+  color: #263b59;
+  font: 12px/1.7 Consolas, monospace;
+  max-height: 400px;
+  overflow: auto;
+}
+
+.issue-code {
+  margin-top: 12px;
+}
+
+/* AI Tutor */
+
+.tutor-output {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #334766;
+  line-height: 1.85;
+  font-size: 14px;
+  background: #f8faff;
+  border: 1px solid #e7edf7;
+  border-radius: 11px;
+  padding: 18px;
+}
+
+
+/* Explanation language dropdown (AI Tutor) */
+.explanation-language-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.explanation-language-control label {
+  font-weight: 600;
+  color: var(--muted);
+}

@@ -1,0 +1,146 @@
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .dashboard-nav {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 800px) {
+  .topbar {
+    position: static;
+    padding: 13px 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .compare-output {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .dashboard-nav {
+    gap: 4px;
+  }
+
+  .dashboard-nav a {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  .dashboard-shortcuts .btn {
+    flex: 1 1 100%;
+  }
+
+  .container {
+    width: calc(100% - 20px);
+  }
+
+  .hero {
+    padding-top: 28px;
+  }
+
+  h1 {
+    font-size: 30px;
+    letter-spacing: -0.7px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .stats-grid {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 12px;
+  }
+
+  .stat strong {
+    font-size: 20px;
+  }
+
+  .toolbar select {
+    flex: 1;
+  }
+
+  .toolbar .btn {
+    flex: 1;
+  }
+
+  .primary-actions .btn {
+    flex: 1 1 140px;
+  }
+
+  .editor-footer {
+    flex-direction: column;
+  }
+
+  .result-actions {
+    width: 100%;
+  }
+
+  .result-actions .btn {
+    flex: 1 1 120px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .panel {
+    padding: 15px;
+    border-radius: 13px;
+  }
+
+  #codeInput {
+    min-height: 280px;
+  }
+
+  #fixedOutput {
+    min-height: 260px;
+  }
+
+  .issue-card,
+  .history-card {
+    padding: 13px;
+  }
+
+  .pill {
+    font-size: 9px;
+  }
+}
+
